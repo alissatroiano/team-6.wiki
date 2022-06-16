@@ -16,3 +16,9 @@ Welcome to the team-6 wiki! Jot down your ideas for our Hackathon project here!
 - Online book club
 
 - Online parade
+
+- Wall of Support
+    - Message board where people can post support so LGBTQ+ people don't feel alone
+
+- Information for allies
+    - Source of information for allies to learn more about the community
